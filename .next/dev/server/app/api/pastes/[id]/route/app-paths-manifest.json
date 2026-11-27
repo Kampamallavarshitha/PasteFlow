@@ -1,0 +1,3 @@
+{
+  "/api/pastes/[id]/route": "app/api/pastes/[id]/route.js"
+}

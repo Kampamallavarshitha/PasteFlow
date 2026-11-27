@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/csai4/Downloads/pasteflow/app/layout.js"],"sourcesContent":["\r\nimport \"./globals.css\";\r\n\r\nexport const metadata = {\r\n    title: \"PasteFlow\",\r\n    description: \"Simple, fast and secure text sharing\",\r\n};\r\n\r\nexport default function RootLayout({ children }) {\r\n    return (\r\n        <html lang=\"en\">\r\n            <body>{children}</body>\r\n        </html>\r\n    );\r\n}\r\n"],"names":["metadata","title","description","RootLayout","children","lang"],"mappings":";;;;;;;;;AAGO,MAAMA,WAAW;IACpBC,OAAO;IACPC,aAAa;AACjB;AAEe,SAASC,WAAW,EAAEC,QAAQ,EAAE;IAC3C,qBACI,8OAAC;QAAKC,MAAK;kBACP,cAAA,8OAAC;sBAAMD;;;;;;;;;;;AAGnB"}},
+    {"offset": {"line": 41, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/csai4/Downloads/pasteflow/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,4HACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}

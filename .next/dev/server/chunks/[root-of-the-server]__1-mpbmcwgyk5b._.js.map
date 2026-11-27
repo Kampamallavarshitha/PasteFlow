@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 64, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/csai4/Downloads/pasteflow/app/api/health/route.js"],"sourcesContent":["\r\n\r\nimport pool from \"../../../../lib/db\";\r\n\r\nexport async function GET() {\r\n    try {\r\n        const result = await pool.query(\r\n            \"SELECT NOW() AS current_time\"\r\n        );\r\n\r\n        return Response.json({\r\n            success: true,\r\n            message: \"PasteFlow database connected successfully\",\r\n            databaseTime: result.rows[0].current_time,\r\n        });\r\n\r\n    } catch (error) {\r\n        console.error(\"Database connection error:\", error);\r\n\r\n        return Response.json({\r\n            success: false,\r\n            message: \"Database connection failed\",\r\n        }, { status: 500 });\r\n    }\r\n}\r\n"],"names":["GET","result","pool","query","Response","json","success","message","databaseTime","rows","current_time","error","console","status"],"mappings":";;;;;;;;;;AAIO,eAAeA;IAClB,IAAI;QACA,MAAMC,SAAS,MAAMC,KAAKC,KAAK,CAC3B;QAGJ,OAAOC,SAASC,IAAI,CAAC;YACjBC,SAAS;YACTC,SAAS;YACTC,cAAcP,OAAOQ,IAAI,CAAC,EAAE,CAACC,YAAY;QAC7C;IAEJ,EAAE,OAAOC,OAAO;QACZC,QAAQD,KAAK,CAAC,8BAA8BA;QAE5C,OAAOP,SAASC,IAAI,CAAC;YACjBC,SAAS;YACTC,SAAS;QACb,GAAG;YAAEM,QAAQ;QAAI;IACrB;AACJ"}}]
+}
